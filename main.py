@@ -16,8 +16,8 @@ while True:
     choice = input("What is your choice? ")
 
     if choice == "1":
-        new_task = input("What is your task? ")
-        tasks.append(new_task)
+        newtask = input("What is your task? ")
+        tasks.append(newtask)
         print("Your task has been added")
 
     elif choice == "2":
